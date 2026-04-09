@@ -1,0 +1,56 @@
+@import url('shared.css');
+
+form {
+  max-width: 620px;
+  margin: 0 auto;
+  background: var(--card-bg);
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+label {
+  display: block;
+  margin: 1.4rem 0 0.5rem;
+  font-weight: 500;
+  color: #cbd5e1;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  background: #0f172a;
+  border: 2px solid #334155;
+  color: white;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.form-actions {
+  margin-top: 2.5rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  
+  .form-actions {
+    margin-top: 2.5rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .form-actions .btn {
+    min-width: 160px;
+  }

@@ -1,0 +1,62 @@
+@import url('./shared.css');
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.8rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.stat-card {
+  background: #1e2937;
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+}
+
+.stat-card .number {
+  font-size: 3.4rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+  color: #6366f1;
+  line-height: 1;
+}
+
+.stat-card .label {
+  color: #94a3b8;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.stat-card .genre {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #f43f5e;
+  margin: 0.8rem 0 0.4rem;
+  line-height: 1.3;
+  
+  /* свойства для предотвращения вылезания текста */
+  word-break: break-word;           /* разбивает длинные слова */
+  overflow-wrap: break-word;        /* современный вариант */
+  hyphens: auto;                    /* переносы где возможно */
+  
+  max-width: 100%;
+  display: block;
+}
+
+/* делаем чуть меньше шрифт */
+.stat-card .genre.long {
+  font-size: 1.7rem;
+}
